@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>Stiff Totemo API — Multi Scraper & Media Downloader REST API</title>
+  <meta name="title" content="Stiff Totemo API — Multi Scraper & Media Downloader REST API" />
+  <meta name="description" content="Stiff Totemo adalah REST API scraper multi-platform. Download video YouTube, TikTok, Instagram, Pinterest, generate gambar AI (txt2img), cuaca, quotes, dan 90+ tools lainnya. View & download media langsung." />
+  <meta name="keywords" content="stiff totemo, stiff totemo api, scraper api, youtube downloader api, tiktok downloader, instagram downloader, txt2img api, media downloader, rest api scraper, download video, ai image generator" />
+  <meta name="author" content="Stiff Totemo" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://stiff-totemo.example.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stiff-totemo.example.com/" />
+  <meta property="og:title" content="Stiff Totemo API — Multi Scraper & Media Downloader" />
+  <meta property="og:description" content="REST API scraper multi-platform. Download YouTube, TikTok, Instagram, generate AI images, dan 90+ tools. View & download media langsung." />
+  <meta property="og:image" content="/avatar.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:site_name" content="Stiff Totemo" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://stiff-totemo.example.com/" />
+  <meta name="twitter:title" content="Stiff Totemo API — Multi Scraper REST API" />
+  <meta name="twitter:description" content="Download media, generate AI images, 90+ scraper tools. View & download langsung." />
+  <meta name="twitter:image" content="/avatar.png" />
+  <meta name="twitter:creator" content="@stifftotemo" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/avatar.png" />
+  <link rel="apple-touch-icon" href="/avatar.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Stiff Totemo API",
+    "alternateName": "Stiff Totemo",
+    "url": "https://stiff-totemo.example.com/",
+    "description": "Multi-purpose scraper & media downloader REST API. Support YouTube, TikTok, Instagram, Pinterest, AI image generation, and 90+ tools.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Stiff Totemo",
+      "image": "/avatar.png"
+    },
+    "image": "/avatar.png",
+    "keywords": "scraper api, youtube downloader, tiktok downloader, instagram downloader, txt2img, media api"
+  }
+  </script>
+
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand">
+      <img src="/avatar.png" alt="Stiff Totemo Avatar" class="avatar" width="64" height="64" />
+      <div class="brand-text">
+        <h1>STIFF TOTEMO</h1>
+        <span class="tag">API · SCRAPER · MEDIA</span>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#endpoints" class="nav-btn">Endpoints</a>
+      <a href="#playground" class="nav-btn">Playground</a>
+      <a href="/api" class="nav-btn accent" target="_blank">JSON</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-card">
+      <div class="badge">v1.0 · 90+ scrapers</div>
+      <h2>Multi Scraper<br/>REST API</h2>
+      <p>Download video & audio dari YouTube, TikTok, Instagram, Pinterest dan banyak lagi. Generate gambar AI, cek cuaca, quotes, translate — semuanya lewat REST API sederhana.</p>
+      <div class="hero-actions">
+        <a href="#playground" class="btn primary">Coba Sekarang</a>
+        <a href="/api/list" class="btn" target="_blank">List Scrapers</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-box">
+        <img src="/avatar.png" alt="Stiff Totemo" class="big-avatar" />
+        <div class="status-dot"></div>
+      </div>
+      <div class="floating-tag t1">YOUTUBE</div>
+      <div class="floating-tag t2">TIKTOK</div>
+      <div class="floating-tag t3">TXT2IMG</div>
+      <div class="floating-tag t4">IG</div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature-card">
+      <div class="icon">📥</div>
+      <h3>Media Download</h3>
+      <p>YouTube, TikTok, Instagram, Pinterest, CapCut, Twitter/X, Facebook, SoundCloud & more.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🖼️</div>
+      <h3>View & Download</h3>
+      <p>Setiap hasil gambar/video bisa langsung di-view di browser atau di-download via endpoint proxy.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🤖</div>
+      <h3>AI Tools</h3>
+      <p>Text-to-Image, chat AI, image upscale, remove background, img2prompt, dan lainnya.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🔍</div>
+      <h3>SEO Ready</h3>
+      <p>Meta tags lengkap, Open Graph, Twitter Card, JSON-LD — mudah ditemukan di Google.</p>
+    </div>
+  </section>
+
+  <!-- ENDPOINTS -->
+  <section id="endpoints" class="section">
+    <h2 class="section-title">// ENDPOINTS</h2>
+    <div class="endpoint-grid">
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api</code>
+        <p>Info API & daftar endpoint utama</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/list</code>
+        <p>Semua nama scraper yang tersedia</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/download?url=</code>
+        <p>Universal downloader (auto-detect platform)</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/youtube?url=</code>
+        <p>YouTube video/audio download</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/tiktok?url=</code>
+        <p>TikTok video + no watermark</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/instagram?url=</code>
+        <p>Instagram post / reel / story</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/pinterest?url=</code>
+        <p>Pinterest pin download</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/txt2img?prompt=&style=</code>
+        <p>Generate gambar dari teks (AI)</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/cuaca?kota=</code>
+        <p>Info cuaca real-time</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/quotes</code>
+        <p>Random quote</p>
+      </div>
+      <div class="ep-card">
+        <span class="method post">POST</span>
+        <code>/api/ai</code>
+        <p>Simple AI chat { "prompt": "..." }</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/api/run/:name</code>
+        <p>Jalankan scraper apapun secara dinamis</p>
+      </div>
+      <div class="ep-card">
+        <span class="method get">GET</span>
+        <code>/media?url=&download=</code>
+        <p>Proxy view / download gambar & video</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYGROUND -->
+  <section id="playground" class="section">
+    <h2 class="section-title">// PLAYGROUND</h2>
+    <div class="play-card">
+      <div class="play-controls">
+        <select id="endpoint">
+          <option value="/api/download?url=">Universal Download</option>
+          <option value="/api/youtube?url=">YouTube</option>
+          <option value="/api/tiktok?url=">TikTok</option>
+          <option value="/api/instagram?url=">Instagram</option>
+          <option value="/api/pinterest?url=">Pinterest</option>
+          <option value="/api/txt2img?prompt=">Text to Image</option>
+          <option value="/api/cuaca?kota=">Cuaca</option>
+          <option value="/api/quotes">Quotes</option>
+          <option value="/api/fact">Random Fact</option>
+          <option value="/api/joke">Joke</option>
+        </select>
+        <input type="text" id="param" placeholder="Masukkan URL / prompt / kota..." />
+        <button class="btn primary" id="runBtn">RUN</button>
+      </div>
+      <pre id="result" class="result-box">// Hasil akan muncul di sini...</pre>
+      <div id="mediaPreview" class="media-preview hidden"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="/avatar.png" alt="Stiff Totemo" width="40" height="40" />
+      <span>STIFF TOTEMO</span>
+    </div>
+    <p>© 2026 Stiff Totemo · Open source scraper API · Made with neo-brutalism</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
